@@ -11,7 +11,6 @@ I'm a BCom Honours Investment Management student at the University of Pretoria, 
 
 An ambitious student with a strong academic foundation in financial analysis and equity valuation. This is complemented by over two years of client-focused experience in fast-paced environments, which has equipped me with essential skills in communication, teamwork, and adaptability. I am eager to apply my analytical abilities and collaborative spirit to contribute meaningfully to informed financial decision-making.
 
-* 🔭 I’m currently working on my Honours research report on **Risk Premia in South African Multi-Asset Flexible Funds**.
 * 🌱 I’m currently deepening my understanding of **Python for financial data analysis** and exploring **systematic trading strategies**.
 * 🤔 I’m looking for opportunities to apply my analytical skills in an entry-level or graduate role in **Investment Management, Asset Management, or Quantitative Finance**.
 * 💬 Ask me about **equity valuation, portfolio theory, or my journey into tech**.
